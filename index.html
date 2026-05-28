@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
+ 
   :root {
     --cream: #EFE6CA;
     --sage: #516048;
@@ -16,7 +16,7 @@
     --light-sage: #c8d4c0;
     --card-bg: #f7f2e6;
   }
-
+ 
   body {
     background: var(--charcoal);
     font-family: 'Poppins', sans-serif;
@@ -25,7 +25,7 @@
     justify-content: center;
     padding: 0 0 80px;
   }
-
+ 
   .phone {
     width: 100%;
     max-width: 420px;
@@ -33,11 +33,11 @@
     min-height: 100vh;
     position: relative;
   }
-
+ 
   /* ── VIEWS ── */
   .view { display: none; }
   .view.active { display: block; }
-
+ 
   /* ── HEADER ── */
   .header {
     background: var(--charcoal);
@@ -45,7 +45,7 @@
     position: relative;
     overflow: hidden;
   }
-
+ 
   .header::after {
     content: '';
     position: absolute;
@@ -54,14 +54,14 @@
     background: var(--cream);
     border-radius: 50% 50% 0 0;
   }
-
+ 
   .header-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin-bottom: 24px;
   }
-
+ 
   .back-btn {
     width: 36px; height: 36px;
     border-radius: 50%;
@@ -74,7 +74,7 @@
     background: none;
   }
   .back-btn:hover { background: rgba(239,230,202,0.1); }
-
+ 
   .stage-badge {
     font-size: 10px;
     letter-spacing: 0.2em;
@@ -86,13 +86,13 @@
     border-radius: 20px;
     border: 1px solid rgba(136,82,34,0.3);
   }
-
+ 
   .progress-dots {
     display: flex;
     gap: 5px;
     align-items: center;
   }
-
+ 
   .p-dot {
     width: 6px; height: 6px;
     border-radius: 50%;
@@ -100,7 +100,7 @@
   }
   .p-dot.active { background: var(--amber); width: 18px; border-radius: 3px; }
   .p-dot.done   { background: var(--sage); }
-
+ 
   .stage-title {
     font-size: 28px;
     font-weight: 300;
@@ -110,25 +110,25 @@
     margin-bottom: 6px;
   }
   .stage-title em { font-style: italic; color: var(--amber); }
-
+ 
   .stage-sub {
     font-size: 12px;
     color: var(--cream);
     opacity: 0.45;
     font-weight: 300;
   }
-
+ 
   /* ── PROGRESS ── */
   .progress-wrap {
     padding: 28px 24px 0;
   }
-
+ 
   .progress-label {
     display: flex;
     justify-content: space-between;
     margin-bottom: 8px;
   }
-
+ 
   .progress-label span {
     font-size: 11px;
     color: var(--charcoal);
@@ -137,32 +137,32 @@
     text-transform: uppercase;
     font-weight: 500;
   }
-
+ 
   .progress-bar {
     height: 3px;
     background: rgba(43,43,43,0.1);
     border-radius: 2px;
     overflow: hidden;
   }
-
+ 
   .progress-fill {
     height: 100%;
     background: var(--amber);
     border-radius: 2px;
     transition: width 0.4s ease;
   }
-
+ 
   /* ── CONTENT ── */
   .content {
     padding: 28px 20px 120px;
   }
-
+ 
   /* ── SECTION ── */
   .section {
     margin-bottom: 32px;
     animation: fadeUp 0.4s ease both;
   }
-
+ 
   .section-label {
     font-size: 10px;
     letter-spacing: 0.2em;
@@ -174,7 +174,7 @@
     align-items: center;
     gap: 8px;
   }
-
+ 
   .section-label::after {
     content: '';
     flex: 1;
@@ -182,7 +182,7 @@
     background: var(--amber);
     opacity: 0.2;
   }
-
+ 
   /* ── INPUT CARDS ── */
   .input-card {
     background: var(--card-bg);
@@ -192,11 +192,11 @@
     border: 1.5px solid transparent;
     transition: border-color 0.2s;
   }
-
+ 
   .input-card:focus-within {
     border-color: rgba(136,82,34,0.25);
   }
-
+ 
   .input-label {
     font-size: 12.5px;
     font-weight: 500;
@@ -204,7 +204,7 @@
     margin-bottom: 4px;
     line-height: 1.4;
   }
-
+ 
   .input-hint {
     font-size: 11px;
     color: var(--charcoal);
@@ -214,7 +214,7 @@
     margin-bottom: 10px;
     line-height: 1.45;
   }
-
+ 
   textarea, input[type="text"] {
     width: 100%;
     background: white;
@@ -230,13 +230,13 @@
     transition: border-color 0.2s;
     line-height: 1.5;
   }
-
+ 
   textarea:focus, input[type="text"]:focus {
     border-color: var(--amber);
   }
-
+ 
   textarea { min-height: 80px; }
-
+ 
   /* Scope selector */
   .scope-options {
     display: grid;
@@ -244,7 +244,7 @@
     gap: 8px;
     margin-top: 4px;
   }
-
+ 
   .scope-opt {
     background: white;
     border: 1.5px solid rgba(43,43,43,0.1);
@@ -258,14 +258,14 @@
     font-weight: 400;
     line-height: 1.3;
   }
-
+ 
   .scope-opt:hover { border-color: rgba(136,82,34,0.3); }
   .scope-opt.selected {
     background: var(--charcoal);
     border-color: var(--charcoal);
     color: var(--cream);
   }
-
+ 
   /* Willingness slider */
   .willingness-opts {
     display: flex;
@@ -273,7 +273,7 @@
     gap: 8px;
     margin-top: 4px;
   }
-
+ 
   .will-opt {
     display: flex;
     align-items: center;
@@ -285,13 +285,13 @@
     cursor: pointer;
     transition: all 0.2s;
   }
-
+ 
   .will-opt:hover { border-color: rgba(136,82,34,0.3); }
   .will-opt.selected {
     background: rgba(81,96,72,0.08);
     border-color: var(--sage);
   }
-
+ 
   .will-radio {
     width: 16px; height: 16px;
     border-radius: 50%;
@@ -300,22 +300,22 @@
     display: flex; align-items: center; justify-content: center;
     transition: all 0.2s;
   }
-
+ 
   .will-opt.selected .will-radio {
     border-color: var(--sage);
     background: var(--sage);
   }
-
+ 
   .will-opt.selected .will-radio::after {
     content: '';
     width: 6px; height: 6px;
     border-radius: 50%;
     background: white;
   }
-
+ 
   .will-text { font-size: 12px; color: var(--charcoal); line-height: 1.35; }
   .will-text small { display: block; font-size: 10.5px; opacity: 0.5; font-style: italic; margin-top: 2px; }
-
+ 
   /* People tags */
   .people-wrap {
     display: flex;
@@ -323,7 +323,7 @@
     gap: 8px;
     margin-top: 4px;
   }
-
+ 
   .person-tag {
     background: white;
     border: 1.5px solid rgba(43,43,43,0.1);
@@ -335,14 +335,14 @@
     transition: all 0.2s;
     user-select: none;
   }
-
+ 
   .person-tag:hover { border-color: rgba(136,82,34,0.3); }
   .person-tag.selected {
     background: var(--charcoal);
     border-color: var(--charcoal);
     color: var(--cream);
   }
-
+ 
   /* Tip card */
   .tip-card {
     background: var(--charcoal);
@@ -352,7 +352,7 @@
     position: relative;
     overflow: hidden;
   }
-
+ 
   .tip-card::before {
     content: '';
     position: absolute;
@@ -361,7 +361,7 @@
     border-radius: 50%;
     background: rgba(136,82,34,0.15);
   }
-
+ 
   .tip-tag {
     font-size: 9px;
     letter-spacing: 0.2em;
@@ -373,9 +373,9 @@
     align-items: center;
     gap: 6px;
   }
-
+ 
   .tip-tag::before { content: '✦'; font-size: 8px; }
-
+ 
   .tip-text {
     font-size: 12.5px;
     color: var(--cream);
@@ -383,9 +383,9 @@
     line-height: 1.6;
     opacity: 0.85;
   }
-
+ 
   .tip-text strong { color: var(--cream); font-weight: 500; }
-
+ 
   /* Reflect card */
   .reflect-card {
     background: rgba(136,82,34,0.07);
@@ -394,7 +394,7 @@
     padding: 16px;
     margin-bottom: 10px;
   }
-
+ 
   .reflect-tag {
     font-size: 9px;
     letter-spacing: 0.2em;
@@ -403,7 +403,7 @@
     font-weight: 600;
     margin-bottom: 8px;
   }
-
+ 
   .reflect-q {
     font-size: 12.5px;
     color: var(--charcoal);
@@ -411,7 +411,7 @@
     line-height: 1.55;
     margin-bottom: 10px;
   }
-
+ 
   /* Flag card */
   .flag-card {
     background: rgba(180,60,60,0.05);
@@ -420,7 +420,7 @@
     padding: 16px;
     margin-bottom: 10px;
   }
-
+ 
   .flag-tag {
     font-size: 9px;
     letter-spacing: 0.2em;
@@ -429,7 +429,7 @@
     font-weight: 600;
     margin-bottom: 8px;
   }
-
+ 
   .flag-text {
     font-size: 12px;
     color: var(--charcoal);
@@ -437,7 +437,7 @@
     line-height: 1.6;
     opacity: 0.8;
   }
-
+ 
   /* ── BOTTOM CTA ── */
   .bottom-cta {
     position: fixed;
@@ -447,7 +447,7 @@
     background: linear-gradient(to top, var(--cream) 80%, transparent);
     padding: 16px 20px 28px;
   }
-
+ 
   .cta-btn {
     width: 100%;
     background: var(--charcoal);
@@ -466,10 +466,10 @@
     justify-content: center;
     gap: 8px;
   }
-
+ 
   .cta-btn:hover { background: var(--amber); transform: translateY(-1px); }
   .cta-btn.ready { background: var(--sage); }
-
+ 
   .cta-sub {
     font-size: 11px;
     color: var(--charcoal);
@@ -478,7 +478,7 @@
     margin-top: 7px;
     letter-spacing: 0.04em;
   }
-
+ 
   /* ── NORTH STAR VIEW ── */
   .ns-header {
     background: var(--charcoal);
@@ -486,7 +486,7 @@
     position: relative;
     overflow: hidden;
   }
-
+ 
   .ns-header::after {
     content: '';
     position: absolute;
@@ -495,7 +495,7 @@
     background: var(--cream);
     border-radius: 50% 50% 0 0;
   }
-
+ 
   .ns-eyebrow {
     font-size: 10px;
     letter-spacing: 0.25em;
@@ -504,7 +504,7 @@
     font-weight: 500;
     margin-bottom: 12px;
   }
-
+ 
   .ns-title {
     font-size: 26px;
     font-weight: 300;
@@ -513,18 +513,18 @@
     line-height: 1.2;
     margin-bottom: 6px;
   }
-
+ 
   .ns-title em { font-style: italic; color: var(--amber); }
-
+ 
   .ns-sub {
     font-size: 12px;
     color: var(--cream);
     opacity: 0.4;
     font-weight: 300;
   }
-
+ 
   .ns-content { padding: 28px 20px 120px; }
-
+ 
   .ns-block {
     background: var(--card-bg);
     border-radius: 10px;
@@ -533,10 +533,10 @@
     border-left: 3px solid var(--amber);
     animation: fadeUp 0.4s ease both;
   }
-
+ 
   .ns-block.sage { border-left-color: var(--sage); }
   .ns-block.dark { background: var(--charcoal); border-left-color: var(--amber); }
-
+ 
   .ns-block-label {
     font-size: 9px;
     letter-spacing: 0.2em;
@@ -545,26 +545,26 @@
     font-weight: 600;
     margin-bottom: 8px;
   }
-
+ 
   .ns-block.sage .ns-block-label { color: var(--sage); }
   .ns-block.dark .ns-block-label { color: var(--amber); }
-
+ 
   .ns-block-value {
     font-size: 13px;
     color: var(--charcoal);
     font-weight: 300;
     line-height: 1.6;
   }
-
+ 
   .ns-block.dark .ns-block-value { color: var(--cream); opacity: 0.85; }
-
+ 
   .ns-people {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
     margin-top: 4px;
   }
-
+ 
   .ns-person {
     background: var(--charcoal);
     color: var(--cream);
@@ -573,7 +573,7 @@
     font-size: 11px;
     font-weight: 400;
   }
-
+ 
   .ns-anchor {
     background: var(--charcoal);
     border-radius: 12px;
@@ -581,7 +581,7 @@
     margin-bottom: 12px;
     text-align: center;
   }
-
+ 
   .ns-anchor-label {
     font-size: 9px;
     letter-spacing: 0.2em;
@@ -590,7 +590,7 @@
     font-weight: 600;
     margin-bottom: 10px;
   }
-
+ 
   .ns-anchor-text {
     font-size: 15px;
     color: var(--cream);
@@ -599,7 +599,7 @@
     font-style: italic;
     opacity: 0.9;
   }
-
+ 
   .ns-note {
     font-size: 11.5px;
     color: var(--charcoal);
@@ -609,7 +609,7 @@
     line-height: 1.6;
     margin: 16px 0;
   }
-
+ 
   .share-btn {
     width: 100%;
     background: white;
@@ -628,14 +628,14 @@
     gap: 8px;
     margin-bottom: 10px;
   }
-
+ 
   .share-btn:hover { border-color: var(--amber); color: var(--amber); }
-
+ 
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: translateY(0); }
   }
-
+ 
   .section:nth-child(1) { animation-delay: 0.05s; }
   .section:nth-child(2) { animation-delay: 0.1s; }
   .section:nth-child(3) { animation-delay: 0.15s; }
@@ -645,10 +645,10 @@
 </head>
 <body>
 <div class="phone">
-
+ 
   <!-- ═══════════════════════════════ VIEW 1 — FORM ═══════════════════════════════ -->
   <div class="view active" id="view-form">
-
+ 
     <div class="header">
       <div class="header-top">
         <button class="back-btn">←</button>
@@ -663,7 +663,7 @@
       <div class="stage-title">The <em>Space</em></div>
       <div class="stage-sub">Get honest with what you have before anything else starts</div>
     </div>
-
+ 
     <div class="progress-wrap">
       <div class="progress-label">
         <span>Your progress</span>
@@ -671,13 +671,13 @@
       </div>
       <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
     </div>
-
+ 
     <div class="content">
-
+ 
       <!-- S1: Scope -->
       <div class="section">
         <div class="section-label">What are we actually doing</div>
-
+ 
         <div class="input-card">
           <div class="input-label">What spaces are you thinking about changing?</div>
           <div class="input-hint">Be as specific as you can — one room, a few rooms, or the whole house.</div>
@@ -688,46 +688,41 @@
             <div class="scope-opt" onclick="toggleScope(this)">Not sure yet</div>
           </div>
         </div>
-
+ 
         <div class="input-card">
           <div class="input-label">Describe the scope in your own words</div>
           <div class="input-hint">Which rooms? What's changing? Even a rough idea is useful.</div>
           <textarea id="scope-desc" placeholder="e.g. We want to open up the kitchen and dining area, add a pantry, and update the main bathroom…" oninput="updateProgress()"></textarea>
         </div>
-
-        <div class="reflect-card">
-          <div class="reflect-tag">Worth asking yourself</div>
-          <div class="reflect-q">"If you'd never seen anyone else's home — what would you actually change about yours?"</div>
-          <textarea placeholder="Your honest answer here…" style="font-size:12px;" oninput="updateProgress()"></textarea>
-        </div>
+ 
       </div>
-
+ 
       <!-- S2: What's working / not -->
       <div class="section">
         <div class="section-label">What's working and what isn't</div>
-
+ 
         <div class="input-card">
           <div class="input-label">What's driving you crazy — specifically?</div>
           <div class="input-hint">"It doesn't work" isn't enough. Is it storage? Layout? Light? Two people can't be in there at once?</div>
           <textarea id="not-working" placeholder="e.g. There's nowhere to put anything in the kitchen. We have no pantry and the bench space disappears the moment you start cooking…" oninput="updateProgress()"></textarea>
         </div>
-
+ 
         <div class="input-card">
           <div class="input-label">What IS working — what would you miss if it changed?</div>
           <div class="input-hint">Don't throw out the good stuff chasing the bad. This matters more than people think.</div>
           <textarea id="working" placeholder="e.g. We love the morning light in the kitchen. The kids' bathroom actually works well for us…" oninput="updateProgress()"></textarea>
         </div>
-
+ 
         <div class="tip-card">
           <div class="tip-tag">Insider tip</div>
           <div class="tip-text">Ask a very honest friend to walk through the space with you. You've stopped seeing it — they haven't. <strong>Notice what their observations bring up in you.</strong> Agreement, resistance, defensiveness — all of it is useful information.</div>
         </div>
       </div>
-
+ 
       <!-- S3: Who's involved -->
       <div class="section">
         <div class="section-label">Who's part of this</div>
-
+ 
         <div class="input-card">
           <div class="input-label">Who else is affected by this project?</div>
           <div class="input-hint">Select everyone who has a say — or will be living with the result.</div>
@@ -739,7 +734,7 @@
             <div class="person-tag" onclick="toggleTag(this)">Just me</div>
           </div>
         </div>
-
+ 
         <div class="input-card">
           <div class="input-label">Are you all aligned on what you're doing and why?</div>
           <div class="input-hint">Have you actually sat down together and agreed — or is this still in your head?</div>
@@ -758,18 +753,13 @@
             </div>
           </div>
         </div>
-
-        <div class="reflect-card">
-          <div class="reflect-tag">Worth asking yourself</div>
-          <div class="reflect-q">"When you imagine the finished space — does it feel completely different to now, or like a better version of what you already have?"</div>
-          <textarea placeholder="Your honest answer…" style="font-size:12px;" oninput="updateProgress()"></textarea>
-        </div>
+ 
       </div>
-
+ 
       <!-- S4: How far -->
       <div class="section">
         <div class="section-label">How far are you willing to go</div>
-
+ 
         <div class="input-card">
           <div class="input-label">What level of change are you open to?</div>
           <div class="input-hint">Be honest — this shapes everything that comes next.</div>
@@ -792,36 +782,31 @@
             </div>
           </div>
         </div>
-
+ 
         <div class="tip-card">
           <div class="tip-tag">Insider tip</div>
           <div class="tip-text">Moving walls and extending have <strong>consenting implications</strong> — costs, timeframes, council involvement. A good designer or builder flags this on day one. If they don't bring it up, ask directly.</div>
         </div>
-
-        <div class="flag-card">
-          <div class="flag-tag">🚩 Red flag</div>
-          <div class="flag-text">If a professional doesn't raise consent when you're talking about structural changes — that's a problem. It either means they don't know, or they're telling you what you want to hear. Neither is good.</div>
-        </div>
+ 
       </div>
-
+ 
       <!-- S5: North star -->
       <div class="section">
         <div class="section-label">Your north star</div>
-
+ 
         <div class="input-card">
-          <div class="input-label">In one or two sentences — what are you actually trying to achieve?</div>
-          <div class="input-hint">Not what you're changing. Why you're changing it. This becomes your anchor when decisions get hard later.</div>
-          <textarea id="north-star" placeholder="e.g. We want our home to feel like it works for how we actually live — not how it was built 30 years ago. We need space that brings us together instead of splitting us up…" oninput="updateProgress()" style="min-height:100px;"></textarea>
+          <div class="input-label">Here's what your answers tell us</div>
+          <div class="input-hint">We've drafted this from what you've shared. Edit it until it sounds like you — this becomes your anchor when decisions get hard later.</div>
+          <textarea id="north-star" oninput="updateProgress()" style="min-height:110px;" placeholder="Fill in the sections above and we'll draft your north star for you…"></textarea>
+          <div style="margin-top:8px;">
+            <button onclick="generateNorthStar()" style="background:var(--charcoal);color:var(--cream);border:none;border-radius:7px;padding:8px 14px;font-family:'Poppins',sans-serif;font-size:11px;font-weight:500;cursor:pointer;letter-spacing:0.04em;">✦ Generate from my answers</button>
+          </div>
         </div>
-
-        <div class="reflect-card">
-          <div class="reflect-tag">Remember this</div>
-          <div class="reflect-q">"Pivots are okay — as long as they still serve what you were originally trying to achieve. This statement is what you come back to when things get noisy."</div>
-        </div>
+ 
       </div>
-
+ 
     </div><!-- /content -->
-
+ 
     <div class="bottom-cta">
       <button class="cta-btn" id="cta-btn" onclick="showNorthStar()">
         <span id="cta-text">Complete Stage 1</span>
@@ -829,56 +814,56 @@
       </button>
       <div class="cta-sub" id="cta-sub">Fill in the key sections to continue</div>
     </div>
-
+ 
   </div><!-- /view-form -->
-
-
+ 
+ 
   <!-- ═══════════════════════════════ VIEW 2 — NORTH STAR DOC ═══════════════════════════════ -->
   <div class="view" id="view-ns">
-
+ 
     <div class="ns-header">
       <div class="ns-eyebrow">Stage 01 complete · Your project brief</div>
       <div class="ns-title">Your <em>North Star</em></div>
       <div class="ns-sub">Come back to this whenever things get hard</div>
     </div>
-
+ 
     <div class="ns-content">
-
+ 
       <div class="ns-anchor">
         <div class="ns-anchor-label">What you're trying to achieve</div>
         <div class="ns-anchor-text" id="ns-anchor-text">—</div>
       </div>
-
+ 
       <div class="ns-block" id="ns-scope-block">
         <div class="ns-block-label">Scope</div>
         <div class="ns-block-value" id="ns-scope">—</div>
       </div>
-
+ 
       <div class="ns-block sage" id="ns-working-block">
         <div class="ns-block-label">What's working — keep this</div>
         <div class="ns-block-value" id="ns-working">—</div>
       </div>
-
+ 
       <div class="ns-block" id="ns-not-working-block">
         <div class="ns-block-label">What's not working — fix this</div>
         <div class="ns-block-value" id="ns-not-working">—</div>
       </div>
-
+ 
       <div class="ns-block sage" id="ns-people-block">
         <div class="ns-block-label">People involved</div>
         <div class="ns-people" id="ns-people">—</div>
       </div>
-
+ 
       <div class="ns-block" id="ns-extent-block">
         <div class="ns-block-label">How far you're willing to go</div>
         <div class="ns-block-value" id="ns-extent">—</div>
       </div>
-
+ 
       <div class="ns-note">This document was created on <span id="ns-date"></span> · It belongs to your project, not to anyone else</div>
-
+ 
       <button class="share-btn">📋 Share with your designer or builder</button>
       <button class="share-btn">📄 Save as PDF</button>
-
+ 
       <div class="bottom-cta" style="position:relative;padding:16px 0 0;background:none;">
         <button class="cta-btn ready" onclick="goToStage2()">
           <span>Move to Stage 2 — The Inspiration</span>
@@ -886,19 +871,19 @@
         </button>
         <div class="cta-sub">Or <span style="text-decoration:underline;cursor:pointer;" onclick="showForm()">go back and edit Stage 1</span></div>
       </div>
-
+ 
     </div>
   </div><!-- /view-ns -->
-
+ 
 </div><!-- /phone -->
-
+ 
 <script>
   // ── scope selection (multi) ──
   function toggleScope(el) {
     el.classList.toggle('selected');
     updateProgress();
   }
-
+ 
   // ── radio-style groups ──
   function toggleWill(el, group) {
     document.querySelectorAll(`.will-opt[data-group="${group}"]`).forEach(o => o.classList.remove('selected'));
@@ -910,13 +895,13 @@
     el.classList.add('selected');
     updateProgress();
   }
-
+ 
   // ── person tags ──
   function toggleTag(el) {
     el.classList.toggle('selected');
     updateProgress();
   }
-
+ 
   // ── progress ──
   function updateProgress() {
     let filled = 0;
@@ -925,11 +910,11 @@
     if (document.getElementById('working').value.trim()) filled++;
     if (document.querySelector('.will-opt.selected')) filled++;
     if (document.getElementById('north-star').value.trim()) filled++;
-
+ 
     const pct = Math.round((filled / 5) * 100);
     document.getElementById('progress-fill').style.width = pct + '%';
     document.getElementById('progress-text').textContent = filled + ' of 5 sections';
-
+ 
     const btn = document.getElementById('cta-btn');
     const sub = document.getElementById('cta-sub');
     if (filled >= 3) {
@@ -942,22 +927,103 @@
       sub.textContent = 'Fill in the key sections to continue';
     }
   }
-
+ 
+  // ── generate north star from answers ──
+  function generateNorthStar() {
+    const scopeOpts = [...document.querySelectorAll('.scope-opt.selected')].map(o => o.textContent);
+    const scopeDesc = document.getElementById('scope-desc').value.trim();
+    const notWorking = document.getElementById('not-working').value.trim();
+    const working = document.getElementById('working').value.trim();
+    const people = [...document.querySelectorAll('.person-tag.selected')].map(t => t.textContent);
+    const extentEl = document.querySelector('.will-opt[data-group="extent"].selected .will-text');
+    const extent = extentEl ? extentEl.firstChild.textContent.trim() : '';
+ 
+    if (!scopeOpts.length && !scopeDesc && !notWorking) {
+      document.getElementById('north-star').placeholder = 'Fill in a few sections above first, then tap generate again…';
+      return;
+    }
+ 
+    const isJustMe = people.includes('Just me');
+    const hasPartner = people.includes('Partner');
+    const hasKids = people.includes('Kids');
+    const we = isJustMe ? 'I' : 'We';
+    const our = isJustMe ? 'my' : 'our';
+    const us = isJustMe ? 'me' : 'us';
+ 
+    // Household description
+    let household = '';
+    if (isJustMe) household = 'This is a solo project';
+    else if (hasPartner && hasKids) household = `This is a family project`;
+    else if (hasPartner) household = `This is a two-person project`;
+    else if (people.length) household = `This project involves ${people.join(' and ').toLowerCase()}`;
+    else household = 'This project';
+ 
+    // Scope sentence
+    let scopeSentence = '';
+    if (scopeDesc) {
+      scopeSentence = `${we}'re looking to ${scopeDesc.charAt(0).toLowerCase() + scopeDesc.slice(1).replace(/\.$/, '')}.`;
+    } else if (scopeOpts.length) {
+      const scopeLabel = scopeOpts.includes('Whole house') ? 'a whole-house renovation' :
+                         scopeOpts.includes('A few rooms') ? 'a multi-room renovation' :
+                         scopeOpts.includes('One room') ? 'a single-room renovation' : 'some changes to the home';
+      scopeSentence = `${we}'re planning ${scopeLabel}.`;
+    }
+ 
+    // Problem sentence
+    let problemSentence = '';
+    if (notWorking) {
+      const trimmed = notWorking.replace(/\.$/, '');
+      problemSentence = `Right now the main issue is ${trimmed.charAt(0).toLowerCase() + trimmed.slice(1)}.`;
+    }
+ 
+    // Keep sentence
+    let keepSentence = '';
+    if (working) {
+      const trimmed = working.replace(/\.$/, '');
+      keepSentence = `${we} want to keep what's already working — ${trimmed.charAt(0).toLowerCase() + trimmed.slice(1)}.`;
+    }
+ 
+    // Extent sentence
+    let extentSentence = '';
+    if (extent && !extent.toLowerCase().includes('not sure')) {
+      const extentMap = {
+        'Work within the existing layout': `${we}'re looking to work within the existing layout — same footprint, updated.`,
+        'Open to moving walls or changing layout': `${we}'re open to moving walls or changing the layout if it means getting the result right.`,
+        'Would consider extending — adding space': `${we}'re open to extending and adding space if that's what it takes.`,
+      };
+      extentSentence = extentMap[extent] || '';
+    }
+ 
+    const sentences = [
+      household ? household + (scopeSentence ? '' : '.') : '',
+      scopeSentence,
+      problemSentence,
+      keepSentence,
+      extentSentence
+    ].filter(Boolean);
+ 
+    document.getElementById('north-star').value = sentences.join(' ');
+    updateProgress();
+  }
+ 
   // ── show north star doc ──
   function showNorthStar() {
-    // North star anchor
+    // Auto-generate if empty
+    if (!document.getElementById('north-star').value.trim()) {
+      generateNorthStar();
+    }
     const ns = document.getElementById('north-star').value.trim();
-    document.getElementById('ns-anchor-text').textContent = ns || 'You haven\'t written your north star yet — go back and add it.';
-
+    document.getElementById('ns-anchor-text').textContent = ns || 'Add more details above to generate your north star.';
+ 
     // Scope
     const scopeOpts = [...document.querySelectorAll('.scope-opt.selected')].map(o => o.textContent).join(', ');
     const scopeDesc = document.getElementById('scope-desc').value.trim();
     document.getElementById('ns-scope').textContent = [scopeOpts, scopeDesc].filter(Boolean).join(' — ') || 'Not specified yet';
-
+ 
     // Working / not working
     document.getElementById('ns-working').textContent = document.getElementById('working').value.trim() || 'Not specified yet';
     document.getElementById('ns-not-working').textContent = document.getElementById('not-working').value.trim() || 'Not specified yet';
-
+ 
     // People
     const people = [...document.querySelectorAll('.person-tag.selected')].map(t => t.textContent);
     const peopleEl = document.getElementById('ns-people');
@@ -966,30 +1032,30 @@
     } else {
       peopleEl.textContent = 'Not specified yet';
     }
-
+ 
     // Extent
     const extentEl = document.querySelector('.will-opt.selected .will-text');
     document.getElementById('ns-extent').textContent = extentEl ? extentEl.firstChild.textContent.trim() : 'Not specified yet';
-
+ 
     // Date
     document.getElementById('ns-date').textContent = new Date().toLocaleDateString('en-NZ', { day:'numeric', month:'long', year:'numeric' });
-
+ 
     // Switch view
     document.getElementById('view-form').classList.remove('active');
     document.getElementById('view-ns').classList.add('active');
     window.scrollTo(0,0);
   }
-
+ 
   function showForm() {
     document.getElementById('view-ns').classList.remove('active');
     document.getElementById('view-form').classList.add('active');
     window.scrollTo(0,0);
   }
-
+ 
   function goToStage2() {
     alert('Stage 2 — The Inspiration coming soon!');
   }
-
+ 
   updateProgress();
 </script>
 </body>
